@@ -1,6 +1,6 @@
 # Matías Bordone
 
-I work on efficient and accessible AI on resource-constrained Hardware: what runs, how fast, and for whom. PhD researcher and lecturer at the NLP Group, FaMAF-UNC (Córdoba, Argentina). I enjoy making things, building open tools, and contributing to free software communities through Fundación Vía Libre, LibreBase, Cybercirujas, and FLISoL Córdoba.
+I work on efficient and accessible AI on resource-constrained hardware: what runs, how fast, and for whom. PhD researcher and lecturer at the NLP Group, FaMAF-UNC (Córdoba, Argentina). I enjoy making things, building open tools, and contributing to free software communities through Fundación Vía Libre, LibreBase, Cybercirujas, and FLISoL Córdoba.
 
 ## Selected work
 
