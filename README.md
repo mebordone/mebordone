@@ -1,6 +1,6 @@
 # Matías Bordone
 
-I work on small language models on modest hardware: what runs, how fast, and for whom. PhD researcher and lecturer at the NLP Group, FaMAF-UNC (Córdoba, Argentina). I build open tools with Fundación Vía Libre and organize free software communities (FLISoL Córdoba).
+I work on small language models on resources-contstrained hardware: what runs, how fast, and for whom. PhD researcher and lecturer at the NLP Group, FaMAF-UNC (Córdoba, Argentina). I enjoy making thing and building open tools with Fundación Vía Libre and organizing free software communities like Librebase, Cybercirujas and FLISoL Córdoba.
 
 ## Selected work
 
